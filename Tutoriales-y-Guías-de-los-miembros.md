@@ -1,5 +1,6 @@
 [Todos los tutoriales (filtro del grupo)](https://bit.ly/3oictia)
-# Guías
+### Fundamentales
+* **Introducción a los algoritmos y la programación** _Por Luisina de Paula_ [Playlist en YouTube](https://www.youtube.com/playlist?list=PLQxX2eiEaqbzRVxjkstjLmmn9enb0x3zi)
 ### PHP
 * **Instalar servidor local de pruebas** _Por Pa Blo_ [Parte 1 (win 10)](https://bit.ly/2IgL80m)
 ### Laborales
